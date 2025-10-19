@@ -10,7 +10,6 @@ export default function Footer() {
               </div>
               <span className="font-bold">Belleza Elegante</span>
             </div>
-            <p className="text-background/70">Tu salón de belleza de confianza desde 2014</p>
           </div>
 
           <div>
